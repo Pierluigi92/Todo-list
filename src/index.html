@@ -1,11 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
 <body>
-    
+    <aside class="sidebar">
+        <nav class="overview-nav">
+            <h2 class="overview-nav-header">Tasks</h2>
+
+            <button type="button" data-view="all"><i data-lucide="inbox"></i>All task</button>
+            <button type="button" data-view="today"><i data-lucide="sun"></i>Today</button>
+            <button type="button" data-view="tomorrow"><i data-lucide="sunrise"></i>Tomorrow</button>
+            <button type="button" data-view="week"><i data-lucide="calendar-days"></i>This week</button>
+        </nav>
+
+        <section class="projects-section">
+
+            <h2 class="sidebar-heading">Projects</h2>
+            
+            <button type="button" class="btn-new-project"><i data-lucide="folder-plus"></i></button>
+            
+            <ul class="projects-list"></ul>
+            
+            <form class="project-form" hidden>
+                <div class="input-wrapper" >  
+                    <input type="text"
+                    name="project-name"
+                    class="project-name-input"
+                    placeholder="Project Name"
+                    aria-label="project-name" 
+                    maxlength="100"
+                    >
+
+                    <button type="submit" class="btn-add-project"><i data-lucide="folder-plus"></i></button>
+                    <button type="button" class="btn-close-project"><i data-lucide="trash-2"></i></button>
+                </div>
+            </form>
+            
+        </section>
+    </aside>
+
+    <main>
+        <section class="todos-section">
+            <button type="button" class="btn-new-todo"><i data-lucide="circle-plus"></i>Add Task</button>
+
+            <ul class="todos-list"></ul>
+        </section>
+    </main>
+
+    <dialog>
+        <form class="todo-form">
+            <div class="model-header">
+                <h3 class="form-title">New Task</h3>
+            </div>
+
+           <input class="todo-name-input"
+                type="text"      
+                name="todo-name"
+                placeholder="Title"
+                required
+            >
+            <textarea class="form-description" name="description" placeholder="Description"></textarea>
+
+            <input class="form-date" type="date" name="dueDate">
+
+            <label for="priority"></label>
+            <select class="form-priority" id="priority" name="priority">
+                <option value="" disabled selected>-- Select priority --</option>
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+
+            <div class="btn-dialog">
+                <button type="submit" class="btn-save-todo"><i data-lucide="circle-plus"></i></button>
+                <button type="button" class="btn-close-todo"><i data-lucide="trash-2"></i></button>
+            </div>
+        </form>
+    </dialog>
 </body>
 </html>

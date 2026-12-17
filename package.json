@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "description": "Template moderno con Webpack 5 senza Babel e ottimizzazioni attive",
   "type": "module",
-  "sideEffects": false,
+  "sideEffects": [
+    "*.css"
+  ],
   "scripts": {
     "dev": "webpack serve --config webpack.dev.js",
     "build": "webpack --config webpack.prod.js",
@@ -20,5 +22,9 @@
     "webpack-cli": "^7.3.1",
     "webpack-dev-server": "^6.1.0",
     "webpack-merge": "^6.0.1"
+  },
+  "dependencies": {
+    "date-fns": "^4.4.0",
+    "lucide": "^1.85.0"
   }
 }

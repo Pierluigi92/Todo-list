@@ -9,6 +9,7 @@ export default merge(common, {
     open: true,
     hot: true,
     compress: true,
+    watchFiles: ["src/**/*.html"],
   },
   module: {
     rules: [
