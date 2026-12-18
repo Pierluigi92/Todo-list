@@ -12,6 +12,7 @@ export default {
     chunkFilename: "js/[name].[contenthash].chunk.js",
     path: path.resolve(__dirname, "dist"),
     assetModuleFilename: "assets/[name].[hash][ext][query]",
+    publicPath: "auto",
     clean: true,
   },
   cache: {
