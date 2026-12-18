@@ -33,7 +33,7 @@ createIcons({
 const savedData = load();
 const app = savedData ? AppController.fromData(savedData) : new AppController();
 
-const getDinamicdate = (daysToAdd = 0) => {
+const getDynamicDate = (daysToAdd = 0) => {
     return format(addDays(new Date(), daysToAdd), 'yyyy-MM-dd');
 };
 
@@ -41,21 +41,21 @@ if (!savedData) {
     app.addTodoToActiveProject({
         name: 'Review closures and scope',
         description: 'Create small examples using inner functions to understand which variables remain accessible after the outer function has executed.',
-        dueDate: getDinamicdate(1),
+        dueDate: getDynamicDate(1),
         priority: 'High'
     });
 
     app.addTodoToActiveProject({
         name: 'Complete the exercises on ES6 modules',
         description: 'Separate the code into files, use import and export, and verify that the app works via the development server.',
-        dueDate: getDinamicdate(5),
+        dueDate: getDynamicDate(5),
         priority: 'Medium'
     });
 
     app.addTodoToActiveProject({
         name: 'Read the date-fns documentation',
         description: 'Try out `format`, `addDays`, and `isThisWeek` using sample dates for the Todo List.',
-        dueDate: getDinamicdate(0),
+        dueDate: getDynamicDate(0),
         priority: 'Low'
     });
 }
